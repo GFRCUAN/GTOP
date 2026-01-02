@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTOP - Marketplace Roblox Terpercaya</title>
+    <style>
+        /* CSS Dasar - Reset dan Font */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4; /* Warna background abu-abu muda ala marketplace */
+            color: #333;
+        }
+
+        /* Header / Bagian Atas */
+        header {
+            background-color: #fff;
+            padding: 15px 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff5722; /* Warna Oranye mirip Itemku/Shopee */
+            text-decoration: none;
+        }
+
+        /* Container Utama */
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            border-left: 5px solid #ff5722;
+            padding-left: 10px;
+            color: #444;
+        }
+
+        /* Bagian Top Up (Kosong) */
+        .top-up-section {
+            background: #fff;
+            padding: 40px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border: 1px dashed #ccc;
+        }
+
+        /* Bagian Produk (Grid System) */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        /* Kartu Produk - Gaya VC Gamers/Itemku */
+        .card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .card-img {
+            height: 150px;
+            background-color: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .card-body {
+            padding: 15px;
+            flex-grow: 1;
+        }
+
+        .product-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #000;
+        }
+
+        .product-price {
+            color: #ff5722;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .product-desc {
+            font-size: 12px;
+            color: #666;
+            background: #f9f9f9;
+            padding: 8px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .stock-label {
+            font-size: 12px;
+            color: #28a745; /* Hijau untuk stok */
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .btn-buy {
+            width: 100%;
+            padding: 10px;
+            background-color: #ff5722;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-buy:hover {
+            background-color: #e64a19;
+        }
+
+        /* Modal/Popup Pembayaran */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5);
+            justify-content: center;
+            align-items: center;
+            z-index: 200;
+        }
+
+        .modal-content {
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            max-width: 400px;
+            width: 90%;
+            text-align: center;
+        }
+
+        .dana-number {
+            font-size: 20px;
+            font-weight: bold;
+            background: #e3f2fd;
+            padding: 10px;
+            margin: 15px 0;
+            border-radius: 5px;
+            color: #0d47a1;
+        }
+
+        .close-btn {
+            margin-top: 15px;
+            background: #ccc;
+            padding: 8px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">GTOP</a>
+        <div>
+            <span style="margin-right: 15px; cursor: pointer;">Beranda</span>
+            <span style="cursor: pointer;">Hubungi Kami</span>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <h2>Top Up Game</h2>
+        <div class="top-up-section">
+            <h3 style="color: #999;">Layanan Top Up Sedang Maintenance</h3>
+            <p style="color: #bbb;">Silakan cek kembali nanti.</p>
+        </div>
+
+        <h2>Jual Akun Roblox</h2>
+        <div class="product-grid">
+
+            <div class="card">
+                <div class="card-img">
+                    [Gambar Akun Roblox]
+                </div>
+                
+                <div class="card-body">
+                    <div class="product-title">Akun Roblox Ghostfinn</div>
+                    <div class="product-price">Rp 10.000</div>
+                    
+                    <div class="stock-label">✔ Stok Tersedia: 2</div>
+
+                    <div class="product-desc">
+                        <strong>Spek Akun:</strong><br>
+                        • Level: 120+<br>
+                        • Data: Polosan (Belum verif email/no hp)
+                    </div>
+
+                    <button class="btn-buy" onclick="showPayment()">Beli Sekarang</button>
+                </div>
+            </div>
+
+            </div>
+    </div>
+
+    <div class="modal" id="paymentModal">
+        <div class="modal-content">
+            <h3>Konfirmasi Pembelian</h3>
+            <p style="margin-top: 10px;">Silakan transfer sebesar <strong>Rp 10.000</strong> ke nomor DANA berikut:</p>
+            
+            <div class="dana-number">0857-0060-3780</div>
+            
+            <p style="font-size: 13px; color: #666;">Setelah transfer, kirim bukti pembayaran ke Admin untuk menerima data akun.</p>
+            
+            <button class="close-btn" onclick="closePayment()">Tutup</button>
+        </div>
+    </div>
+
+    <script>
+        function showPayment() {
+            // Memunculkan pop-up pembayaran
+            document.getElementById('paymentModal').style.display = 'flex';
+        }
+
+        function closePayment() {
+            // Menutup pop-up
+            document.getElementById('paymentModal').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>
